@@ -1,0 +1,4 @@
+{
+  "name": "a-share-mcp",
+  "install": "./.cursor/install.sh"
+}
